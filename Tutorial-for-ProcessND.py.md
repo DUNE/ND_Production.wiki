@@ -12,7 +12,8 @@ Running a large sample is expensive. All samples should be processed with permis
 Running a large sample and then needing to scrap is a waste of resources.
 
 ### AL9 will probably make these scripts even more outdated
-The AL9 transition is coming soon and we already are seeing problems with these scripts. Please use at your own risk.
+The AL9 transition is coming soon and we already are seeing problems with these scripts. Please use at your own risk. For now, running in a singularity container seems to work.
+`--singularity-image /cvmfs/singularity.opensciencegrid.org/fermilab/fnal-wn-sl7:latest`
 
 ### Please leave files somewhere were all can benefit and documented
 Make sure the are somewhere where everyone can use them. Also make sure what is in the files is well documented. Like the individual settings
@@ -50,7 +51,7 @@ Please make sure to at least tag the version of dune-tms you used, so that we ha
 
 `python ProcessND.py --stages tmsreco --indir /pnfs/dune/persistent/users/abooth/Production/MiniProdN1p2-v1r1/run-spill-build/output/MiniProdN1p2_NDLAr_1E19_RHC.spill/EDEPSIM_SPILLS/00000/ --outdir /pnfs/dune/scratch/users/kleykamp/nd_production/2024-04-11_add_truth_info_test`
 
-`jobsub_submit --group dune --role=Analysis -N 100 --OS=SL7 --expected-lifetime=24h --memory=4000MB --tar_file_name dropbox:///pnfs/dune/persistent/users/kleykamp/dune-tms_tarfiles/2024-04-11_add_truth_info_test.tar.gz file://processnd.sh/`
+`jobsub_submit --group dune --role=Analysis -N 100 --singularity-image /cvmfs/singularity.opensciencegrid.org/fermilab/fnal-wn-sl7:latest --expected-lifetime=24h --memory=4000MB --tar_file_name dropbox:///pnfs/dune/persistent/users/kleykamp/dune-tms_tarfiles/2024-04-11_add_truth_info_test.tar.gz file://processnd.sh/`
 
 # Example of running all stages
 
