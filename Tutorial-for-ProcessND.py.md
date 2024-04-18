@@ -43,9 +43,14 @@ cd scripts # For ProcessND.py
 `--tar_file_name` - This should point to the dune-tms tar file. Eventually this will be its own product but for now all the code needed to run dune-tms lives in its tar file.
 ```
 tar -czvf dune-tms.tar.gz dune-tms
-mv dune-tms.tar.gz /pnfs/dune/persistent/users/kleykamp/dune-tms_tarfiles/2024-04-11_add_truth_info_test.tar.gz
+mv dune-tms.tar.gz /pnfs/dune/persistent/users/kleykamp/dune-tms_tarfiles/2024-04-18_add_truth_info_test.tar.gz
 ```
-Please make sure to at least tag the version of dune-tms you used, so that we have some reproducability. Ideally we all use the same release. Talk to #nd_muon_spectrometer or #nd_muon_spectrometer_code if unsure. It's unlikely this tutorial will have the latest version.
+Please make sure to at least tag the version of dune-tms you used, so that we have some reproducability. Here's an example corresponding to the tar file above:
+``` 
+git tag kleykamp_2024-04-18_add_truth_info_test
+git push origin kleykamp_2024-04-18_add_truth_info_test
+```
+Ideally we all use the same release. Talk to #nd_muon_spectrometer or #nd_muon_spectrometer_code if unsure. It's unlikely this tutorial will have the latest version.
 
 # Example of running TMS-only sample
 
