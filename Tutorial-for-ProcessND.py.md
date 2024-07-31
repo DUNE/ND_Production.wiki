@@ -64,6 +64,10 @@ Ideally we all use the same release. Talk to #nd_muon_spectrometer or #nd_muon_s
 
 Then run jobsub_submit. This adds `gen+g4` stages, which are genie (neutrino interaction simulation) and edep_sim (particle through detector simulation). In this case, we need to point to the correct version of the geometry, which is `geometry_v_1.0.3` as of 2024-04-17 (always check that this is still true). We first point to the location on pnfs where it's copied from, and then the name. `--topvol volDetEnclosure` is so that it only simulates events in LAr and TMS (and possibly sand?). Otherwise it would simulate in the whole rock detector
 
+## Other parameter changes
+* Run only genie and edep sim. Use `--stages gen+g4`
+* Run LAr-only - Use `--topvol volLArBath`
+
 # Other ways of processing
 
 ## Overlay (pileup) simulation
