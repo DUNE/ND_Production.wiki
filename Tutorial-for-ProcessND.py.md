@@ -66,7 +66,7 @@ Then run jobsub_submit. This adds `gen+g4` stages, which are genie (neutrino int
 
 ## Other parameter changes
 * Run only genie and edep sim. Use `--stages gen+g4`
-* Run LAr-only - Use `--topvol volLArBath`
+* Run LAr-only - Use `--topvol volLArBath`. You can look at the geometry files through our geometry viewer [here](https://dune.github.io/dunendggd/). You can find out more about geometry on the [#nd_geometry slack channel](https://dunescience.slack.com/archives/C0500L3MXCP)
 
 # Other ways of processing
 
