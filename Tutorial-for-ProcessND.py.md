@@ -65,7 +65,7 @@ Ideally we all use the same release. Talk to #nd_muon_spectrometer or #nd_muon_s
 Then run jobsub_submit. This adds `gen+g4` stages, which are genie (neutrino interaction simulation) and edep_sim (particle through detector simulation). In this case, we need to point to the correct version of the geometry, which is `geometry_v_1.0.3` as of 2024-04-17 (always check that this is still true). We first point to the location on pnfs where it's copied from, and then the name. `--topvol volDetEnclosure` is so that it only simulates events in LAr, TMS, and Sand. It also simulates some of the crane, elevator, and egress hallway. But if you use `volWorld`, it would simulate in the whole rock detector which is very inefficient (our modern code uses a more efficient rockbox technique)
 
 ## Other parameter changes
-* Run only genie and edep sim. Use `--stages gen+g4`
+* Run only genie and edep sim. Use `--stages gen+g4`. When doing this, we no longer need the `--tar_file_name` parameter, which holds only the dune-tms code
 * Run LAr-only - Use `--topvol volLArBath`. You can look at the geometry files through our geometry viewer [here](https://dune.github.io/dunendggd/). You can find out more about geometry on the [#nd_geometry slack channel](https://dunescience.slack.com/archives/C0500L3MXCP)
 
 # Other ways of processing
