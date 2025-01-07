@@ -1,4 +1,6 @@
 # Warnings (Important please read)
+### Read known gotchas at the bottom for additional hints
+
 ### ProcessND is outdated
 This is a tutorial for ProcessND.py, but it is ***outdated***. The official way of making samples is on nersc. Please talk to #nd_production or #nd_reco_sim on slack for more information about that.
 
@@ -84,3 +86,10 @@ We can process with off-axis fluxes using the `-oa` (off-axis) option, which tak
 
 ## B-field
 It is possible to run with alternate B-fields, but I'm not sure how. I don't think the existing ProcessND.py handles it correctly, at least I haven't seen it validated.
+
+# Known gotchas
+It's expected that you'll run ProcessND.py from within the scripts directory. So this will not work
+```
+python ND_Production/scripts/ProcessND.py
+```
+That's because it'll look for `template.sh` which is in that directory. 
