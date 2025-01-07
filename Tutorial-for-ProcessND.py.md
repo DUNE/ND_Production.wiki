@@ -29,6 +29,12 @@ cd <dir with your local copy of ND_Production>
 cd scripts # For ProcessND.py
 ```
 
+## SL7 vs AL9
+ProcessND.py needs to be run inside SL7, but the job submission is done within AL9. So first go into an SL7 apptainer, run ProcessND.py, then exit using ctrl-d, then submit the job.
+```
+/cvmfs/oasis.opensciencegrid.org/mis/apptainer/current/bin/apptainer shell --shell=/bin/bash -B /cvmfs,/exp,/nashome,/pnfs/dune,/opt,/run/user,/etc/hostname,/etc/hosts,/etc/krb5.conf --ipc --pid /cvmfs/singularity.opensciencegrid.org/fermilab/fnal-dev-sl7:latest
+```
+
 # Description of ProcessND.py
 `ProcessND.py` takes in a bunch of parameters and then creates `processnd.sh`. This is the actual script that is submitted to the grid with `jobsub_submit`. 
 
