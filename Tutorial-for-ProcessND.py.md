@@ -88,8 +88,13 @@ We can process with off-axis fluxes using the `-oa` (off-axis) option, which tak
 It is possible to run with alternate B-fields, but I'm not sure how. I don't think the existing ProcessND.py handles it correctly, at least I haven't seen it validated.
 
 # Known gotchas
+
+## Run in scripts directory
 It's expected that you'll run ProcessND.py from within the scripts directory. So this will not work
 ```
 python ND_Production/scripts/ProcessND.py
 ```
 That's because it'll look for `template.sh` which is in that directory. 
+
+## Compile in SL7
+dune-tms needs to be compiled in SL7 since you'll be running on SL7. Start the apptainer, run `. setup.sh; make clean; make` and then tarball that.
