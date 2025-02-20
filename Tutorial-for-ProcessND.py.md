@@ -98,3 +98,18 @@ That's because it'll look for `template.sh` which is in that directory.
 
 ## Compile in SL7
 dune-tms needs to be compiled in SL7 since you'll be running on SL7. Start the apptainer, run `. setup.sh; make clean; make` and then tarball that.
+
+```
+# start apptainer
+/cvmfs/oasis.opensciencegrid.org/mis/apptainer/current/bin/apptainer shell --shell=/bin/bash -B /cvmfs,/exp,/nashome,/pnfs/dune,/opt,/run/user,/etc/hostname,/etc/hosts,/etc/krb5.conf --ipc --pid /cvmfs/singularity.opensciencegrid.org/fermilab/fnal-dev-sl7:latest
+
+# in dune-tms
+setup.sh 
+make clean
+make
+# go one directory down
+cd ../ 
+tar -czvf dune-tms.tar.gz dune-tms
+# Move to location on persistent
+mv dune-tms.tar.gz /pnfs/dune/persistent/users/kleykamp/dune-tms_tarfiles/2024-04-18_add_truth_info_test.tar.gz
+```
