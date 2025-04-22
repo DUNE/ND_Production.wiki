@@ -73,7 +73,7 @@ git tag <tag_name>
 git push origin <tag_name>
 # then go down one directory with cd .. and do the following
 tar -czvf dune-tms.tar.gz dune-tms
-mv dune-tms.tar.gz /pnfs/dune/persistent/users/<you>/dune-tms_tarfiles/your_tarfile.tar.gz
+mv dune-tms.tar.gz /pnfs/dune/persistent/users/$USER/dune-tms_tarfiles/your_tarfile.tar.gz
 
 
 ```
@@ -84,13 +84,12 @@ mv dune-tms.tar.gz /pnfs/dune/persistent/users/<you>/dune-tms_tarfiles/your_tarf
 ```bash
 python ProcessND.py --stages tmsreco \
   --indir /pnfs/dune/persistent/users/abooth/.../EDEPSIM_SPILLS/00000/ \
-  --outdir /pnfs/dune/scratch/users/<you>/nd_production/my_test
+  --outdir /pnfs/dune/scratch/users/$USER/nd_production/my_test
 
 jobsub_submit --group dune --role=Analysis -N 100 \
   --singularity-image /cvmfs/singularity.opensciencegrid.org/fermilab/fnal-wn-sl7:latest \
   --expected-lifetime=24h \
   --append_condor_requirements='(TARGET.HAS_CVMFS_dune_osgstorage_org==true)' \
-
   --append_condor_requirements='(TARGET.HAS_CVMFS_larsoft_opensciencegrid_org==true)' \
   --memory=4000MB \
   --tar_file_name dropbox:///pnfs/.../my_tarfile.tar.gz \
@@ -102,8 +101,8 @@ jobsub_submit --group dune --role=Analysis -N 100 \
 ## 🧪 Example: Full Chain (gen + g4 + tmsreco)
 ```bash
 python ProcessND.py \
-  --outdir /pnfs/dune/scratch/users/<you>/nd_production/full_chain \
-  --geometry_location /pnfs/dune/persistent/physicsgroups/dunendsim/geometries/TDR_Production_geometry_v_1.0.3/... \
+  --outdir /pnfs/dune/scratch/users/$USER/nd_production/full_chain \
+  --geometry_location /pnfs/dune/persistent/physicsgroups/dunendsim/geometries/TDR_Production_geometry_v_1.0.3/nd_hall_with_lar_tms_sand_TDR_Production_geometry_v_1.0.3.gdml \
   --manual_geometry_override nd_hall_with_lar_tms_sand_TDR_Production_geometry_v_1.0.3.gdml \
   --topvol volDetEnclosure \
   --pot 1e15 \
