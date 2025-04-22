@@ -15,14 +15,14 @@ Large jobs cost time and computing resources. Always get permission and notify `
 Validate everything before scaling up. Some errors only show up at later stages (e.g., `edep` files exist even when `genie` failed). Review log files carefully.
 
 ### ✅ AL9 Compatible (SL7 No Longer Required)
-These scripts now run **natively in AL9**! SL7 containers are no longer required in most cases.
+These scripts now run **natively in AL9**! SL7 containers are no longer required to run the production script. Still needed to compile dune-tms to run on the grid though.
 
 ### 📂 Make Your Output Useful to Others
 Save your samples in a persistent, accessible location. Document settings clearly for reproducibility.
 
 ### ❓ Why Does This Tutorial Still Exist?
-1. NERSC queues may be long.
-2. Some features like pileup are still easier or more reliable through grid jobs.
+1. Sometimes it can take a while to get a NERSC sample
+2. Some features like pileup are still easier through grid jobs.
 
 ---
 
