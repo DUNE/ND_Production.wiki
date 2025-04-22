@@ -30,7 +30,7 @@ Save your samples in a persistent, accessible location. Document settings clearl
 ```bash
 source /cvmfs/dune.opensciencegrid.org/products/dune/setup_dune.sh
 cd <your local ND_Production clone>
-cd scripts
+cd toolbox/scripts
 ```
 
 
@@ -39,6 +39,7 @@ cd scripts
 source /cvmfs/dune.opensciencegrid.org/products/dune/setup_dune.sh
 cd /exp/dune/app/users/$USER/<your production subdir>
 git clone git@github.com:DUNE/ND_Production.git
+cd ND_Production
 ```
 
 ---
