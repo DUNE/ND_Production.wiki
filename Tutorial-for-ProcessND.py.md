@@ -89,10 +89,9 @@ python ProcessND.py --stages tmsreco \
 jobsub_submit --group dune --role=Analysis -N 100 \
   --singularity-image /cvmfs/singularity.opensciencegrid.org/fermilab/fnal-wn-sl7:latest \
   --expected-lifetime=24h \
-  --append_condor_requirements='(TARGET.HAS_CVMFS_dune_osgstorage_org==true)' \
-  --append_condor_requirements='(TARGET.HAS_CVMFS_larsoft_opensciencegrid_org==true)' \
+  --append_condor_requirements='(TARGET.HAS_Singularity==true&&TARGET.HAS_CVMFS_dune_opensciencegrid_org==true&&TARGET.HAS_CVMFS_larsoft_opensciencegrid_org==true&&TARGET.CVMFS_dune_opensciencegrid_org_REVISION>=1105)' \
   --memory=4000MB \
-  --tar_file_name dropbox:///pnfs/.../my_tarfile.tar.gz \
+  --tar_file_name dropbox:///pnfs/dune/persistent/users/kleykamp/dune-tms_tarfiles/2025-02-13_Kalman_simplest_B_field.tar.gz \
   file://processnd.sh
 ```
 
