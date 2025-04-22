@@ -135,7 +135,7 @@ Refer to the [[geometry viewer](https://dune.github.io/dunendggd/)](https://dune
 
 ### ↔️ Off-Axis Simulation
 ```bash
--oa <distance> --dk2nu
+--oa <distance> --dk2nu
 ```
 * `gsimple` flux files do not support off-axis info.
 
