@@ -1,6 +1,6 @@
 # Summary Table
 
-For the live status of on-going productions, please see [this](https://malleable-august-e41.notion.site/8f9307245c5342aab0563630b4e4332c?v=8e3c9b8c045e484b8ebe6f29fad43813) "living" Notion page. This is also the place to find information on samples made before 2025 (now mostly deprecated).
+For the live status of on-going productions, please see [this](https://malleable-august-e41.notion.site/8f9307245c5342aab0563630b4e4332c?v=8e3c9b8c045e484b8ebe6f29fad43813) "living" Notion page. That page is also the place to find information on samples made before 2025 (now mostly deprecated).
 
 Sample Name | Approximate POT (Order of Magnitude) | Horn Current | Neutrino Generation Volume(s) | Spill Structure | Flux | Notes
 --- | --- | --- | --- |--- |--- |---
