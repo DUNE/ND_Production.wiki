@@ -11,7 +11,7 @@ Sample Name | Approximate POT (Order of Magnitude) | Horn Current | Neutrino Gen
 ## MicroProdN4.1
 
 ### Important Details
-None
+This was a "develop as you produce" sample and cannot be defined by a single `ND_Production` tag, please refer to the live Notion page (linked in the [Versioning]() section) for details.
 
 ### Output File Locations
 
@@ -21,7 +21,9 @@ NERSC | FNAL
 
 ### Versioning
 Repository / Package | Tag / Commit 
---- | --- 
+--- | ---
+See [notion](https://malleable-august-e41.notion.site/8f9307245c5342aab0563630b4e4332c?v=8e3c9b8c045e484b8ebe6f29fad43813) | See [notion](https://malleable-august-e41.notion.site/8f9307245c5342aab0563630b4e4332c?v=8e3c9b8c045e484b8ebe6f29fad43813)
+ 
 
 ## MicroProdN3.4
 ### Important details
