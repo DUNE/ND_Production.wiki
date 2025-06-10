@@ -8,7 +8,7 @@ MicroProdN3.4 | 1e18 | FHC | NDLAr only | One neutrino per spill | Nominal | NDL
 # Sample Details
 ## MicroProdN4.1
 
-### Output File Locations:
+### Output File Locations
 
 NERSC | FNAL 
 --- | --- 
@@ -19,6 +19,9 @@ Repository / Package | Tag / Commit
 --- | --- 
 
 ## MicroProdN3.4
+
+### Output File Locations
+
 NERSC | FNAL 
 --- | --- 
 `/global/cfs/cdirs/dune/users/abooth_dunepro/nd-production/output/MicroProdN3.4` | `/pnfs/dune/persistent/physicsgroups/dunendsim/abooth/nd-production/MicroProdN3.4`
