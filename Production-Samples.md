@@ -34,5 +34,6 @@ NERSC | FNAL
 `/global/cfs/cdirs/dune/users/abooth_dunepro/nd-production/output/MicroProdN3p4` | `/pnfs/dune/persistent/physicsgroups/dunendsim/abooth/nd-production/MicroProdN3p4`
 
 ### Versioning
-Repository / Package | Tag / Commit 
+Repository / Package | Tag / Commit
+--- | --- 
 See [notion](https://malleable-august-e41.notion.site/8f9307245c5342aab0563630b4e4332c?v=8e3c9b8c045e484b8ebe6f29fad43813) | See [notion](https://malleable-august-e41.notion.site/8f9307245c5342aab0563630b4e4332c?v=8e3c9b8c045e484b8ebe6f29fad43813) 
