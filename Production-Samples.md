@@ -27,21 +27,6 @@ Repository / Package | Tag / Commit
 --- | ---
 See [notion](https://malleable-august-e41.notion.site/8f9307245c5342aab0563630b4e4332c?v=8e3c9b8c045e484b8ebe6f29fad43813) | See [notion](https://malleable-august-e41.notion.site/8f9307245c5342aab0563630b4e4332c?v=8e3c9b8c045e484b8ebe6f29fad43813)
 
-## MicroProdN3.2
-### Important details
-First attempt at a "special sample", Genie "NuE" physics list used which is neutrino-electron elastic scattering and inverse muon decay. This sample was only completed up to `EDEPSIM_H5`.
-
-### Output File Locations
-
-NERSC | FNAL 
---- | --- 
-`/global/cfs/cdirs/dune/users/abooth_dunepro/nd-production/output/MicroProdN3p2` | `/pnfs/dune/persistent/physicsgroups/dunendsim/abooth/nd-production/MicroProdN3p2`
-
-### Versioning
-Repository / Package | Tag / Commit
---- | --- 
-See [notion](https://malleable-august-e41.notion.site/8f9307245c5342aab0563630b4e4332c?v=8e3c9b8c045e484b8ebe6f29fad43813) | See [notion](https://malleable-august-e41.notion.site/8f9307245c5342aab0563630b4e4332c?v=8e3c9b8c045e484b8ebe6f29fad43813)
-
 ## MicroProdN3.4
 ### Important details
 For output data tiers downstream of and including `larnd-sim`, the `geomfix` files should be used.
@@ -56,3 +41,18 @@ NERSC | FNAL
 Repository / Package | Tag / Commit
 --- | --- 
 See [notion](https://malleable-august-e41.notion.site/8f9307245c5342aab0563630b4e4332c?v=8e3c9b8c045e484b8ebe6f29fad43813) | See [notion](https://malleable-august-e41.notion.site/8f9307245c5342aab0563630b4e4332c?v=8e3c9b8c045e484b8ebe6f29fad43813) 
+
+## MicroProdN3.2
+### Important details
+First attempt at a "special sample", Genie "NuE" physics list used which is neutrino-electron elastic scattering and inverse muon decay. This sample was only completed up to `EDEPSIM_H5`.
+
+### Output File Locations
+
+NERSC | FNAL 
+--- | --- 
+`/global/cfs/cdirs/dune/users/abooth_dunepro/nd-production/output/MicroProdN3p2` | `/pnfs/dune/persistent/physicsgroups/dunendsim/abooth/nd-production/MicroProdN3p2`
+
+### Versioning
+Repository / Package | Tag / Commit
+--- | --- 
+See [notion](https://malleable-august-e41.notion.site/8f9307245c5342aab0563630b4e4332c?v=8e3c9b8c045e484b8ebe6f29fad43813) | See [notion](https://malleable-august-e41.notion.site/8f9307245c5342aab0563630b4e4332c?v=8e3c9b8c045e484b8ebe6f29fad43813)
