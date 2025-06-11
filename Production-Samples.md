@@ -35,7 +35,7 @@ For output data tiers downstream of and including `larnd-sim`, the `geomfix` fil
 
 NERSC | FNAL 
 --- | --- 
-`/global/cfs/cdirs/dune/users/abooth_dunepro/nd-production/output/MicroProdN3p4` | `/pnfs/dune/persistent/physicsgroups/dunendsim/abooth/nd-production/MicroProdN3p4`
+`/global/cfs/cdirs/dune/users/abooth/nd-production/MicroProdN3p4` | `/pnfs/dune/persistent/physicsgroups/dunendsim/abooth/nd-production/MicroProdN3p4`
 
 ### Versioning
 Repository / Package | Tag / Commit
@@ -50,7 +50,7 @@ First attempt at a "special sample", Genie "NuE" physics list used which is neut
 
 NERSC | FNAL 
 --- | --- 
-`/global/cfs/cdirs/dune/users/abooth_dunepro/nd-production/output/MicroProdN3p2` | `/pnfs/dune/persistent/physicsgroups/dunendsim/abooth/nd-production/MicroProdN3p2`
+`/global/cfs/cdirs/dune/users/abooth/nd-production/MicroProdN3p2` | `/pnfs/dune/persistent/physicsgroups/dunendsim/abooth/nd-production/MicroProdN3p2`
 
 ### Versioning
 Repository / Package | Tag / Commit
