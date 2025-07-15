@@ -112,6 +112,18 @@ python ProcessND.py \
 
 ---
 
+## 🏃 Running Locally
+One can run locally with the `--test` flag. This puts everything in the `test` directory locally but will otherwise be the same. Make sure to run inside an SL7 container as if you're the grid:
+```
+# Start SL7 container
+/cvmfs/oasis.opensciencegrid.org/mis/apptainer/current/bin/apptainer shell --shell=/bin/bash \
+  -B /cvmfs,/exp,/nashome,/pnfs/dune,/opt,/run/user,/etc/hostname,/etc/hosts,/etc/krb5.conf \
+  --ipc --pid \
+  /cvmfs/singularity.opensciencegrid.org/fermilab/fnal-dev-sl7:latest
+# Run the command created with ProcessND.py, make sure to use the --test flag
+./processnd.sh
+```
+---
 ## 🔄 Optional Modifications
 
 ### 🔁 Run Only Genie + EDepSim
