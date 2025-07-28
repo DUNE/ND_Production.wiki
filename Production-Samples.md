@@ -51,7 +51,6 @@ First attempt at a "special sample", Genie "NuE" physics list used which is neut
 NERSC | FNAL 
 --- | --- 
 `/global/cfs/cdirs/dune/users/abooth/nd-production/MicroProdN3p2` (for up to and including `EDEPSIM_H5`) | `/pnfs/dune/persistent/physicsgroups/dunendsim/abooth/nd-production/MicroProdN3p2` (for up to and including `EDEPSIM_H5`)
---- | --- 
 `/global/cfs/cdirs/dune/users/abooth_dunepro/nd-production/output/MicroProdN3p2` (for `LARND` up to and including `LARCV`) |
 
 ### Versioning
