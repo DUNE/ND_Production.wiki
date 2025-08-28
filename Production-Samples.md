@@ -20,7 +20,7 @@ This was a "develop as you produce" sample and cannot be defined by a single `ND
 
 NERSC | FNAL 
 --- | --- 
-`/global/cfs/cdirs/dune/users/abooth_dunepro/nd-production/output/MicroProdN4p1` | `/pnfs/dune/persistent/physicsgroups/dunendsim/abooth/nd-production/MicroProdN4p1`
+`/global/cfs/cdirs/dunepro/people/abooth/nd-production/output/MicroProdN4p1` | `/pnfs/dune/persistent/physicsgroups/dunendsim/abooth/nd-production/MicroProdN4p1`
 
 ### Versioning
 Repository / Package | Tag / Commit 
@@ -51,7 +51,7 @@ First attempt at a "special sample", Genie "NuE" physics list used which is neut
 NERSC | FNAL 
 --- | --- 
 `/global/cfs/cdirs/dune/users/abooth/nd-production/MicroProdN3p2` (for up to and including `EDEPSIM_H5`) | `/pnfs/dune/persistent/physicsgroups/dunendsim/abooth/nd-production/MicroProdN3p2` (for up to and including `EDEPSIM_H5`)
-`/global/cfs/cdirs/dune/users/abooth_dunepro/nd-production/output/MicroProdN3p2` (for `LARND` up to and including `LARCV`) |
+`/global/cfs/cdirs/dunepro/people/abooth/nd-production/output/MicroProdN3p2` (for `LARND` up to and including `LARCV`) |
 
 ### Versioning
 Repository / Package | Tag / Commit
