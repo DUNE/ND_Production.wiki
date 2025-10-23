@@ -6,11 +6,32 @@ For the live status of on-going productions, please see [this](https://malleable
 
 Sample Name | Approximate POT (Order of Magnitude) | Horn Current | Neutrino Generation Volume(s) | Spill Structure | Flux | Notes
 --- | --- | --- | --- |--- |--- |---
+[MiniProdN5](https://github.com/DUNE/ND_Production/wiki/Production-Samples#miniprodn5) | See Sample Details | FHC and RHC | See Sample Details | See Sample Details | See Sample Details | Complete up to and including `EDEPSIM_H5` and `TMSRECO`.
 [MicroProdN4.1](https://github.com/DUNE/ND_Production/wiki/Production-Samples#microprodn41) | 1e16 | FHC | Full ND complex | Full | Nominal | NDLAr Q + L
 [MicroProdN3.4](https://github.com/DUNE/ND_Production/wiki/Production-Samples#microprodn34) | 1e18 | FHC | NDLAr only | One neutrino per spill | Nominal | NDLAr charge only
 [MicroProdN3.2](https://github.com/DUNE/ND_Production/wiki/Production-Samples#microprodn32) | 1e22 equiv. | FHC | NDLAr only | One neutrino per spill | "NuE" Genie physics list (neutrino-electron elastic scatter and inverse muon decay). | NDLAr charge only, up to `LARCV` only.
 
 # Sample Details
+## MiniProdN5
+
+### Important Details
+This sample, currently completed up to and including `EDEPSIM_H5` and `TMSRECO`, is comprised of several subsamples which cover a mixture of horn currents, flux modes and choices of SAND geometry.
+
+Sub-sample Name | Short Description | File Path String Identifier | Approximate POT (Order of Magnitude) | Horn Current | Neutrino Generation Volume(s) | Spill Structure | Flux
+--- | --- | --- | --- | --- | --- | --- | ---
+MiniProdN5.1-nominal-sandrift | Full nominal spill with SAND drift design. | `MiniProdN5p1_NDComplex_FHC.*.full.sanddrift` | 6.4e18 | FHC | Full ND complex | Full | Nominal
+
+### Output File Locations
+
+NERSC | FNAL 
+--- | --- 
+`/global/cfs/cdirs/dunepro/people/abooth/nd-production/output/MiniProdN5` | TBC
+
+### Versioning
+Repository / Package | Tag / Commit 
+--- | ---
+`ND_Production` | nd-production-v03.05 
+
 ## MicroProdN4.1
 
 ### Important Details
