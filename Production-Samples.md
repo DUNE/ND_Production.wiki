@@ -26,7 +26,7 @@ MiniProdN5.2-nominal-sandstt | Full nominal spill with SAND STT design. | `MiniP
 MiniProdN5.1-nueelastic-sandrift | Entirely neutrino-on-electron elastic scattering, 1 event / spill in the NDLAr volume. | `MiniProdN5p1_NDComplex_FHC.*.ndlarfid.sanddrift.nueelastic.singles` | 6.4e21-equiv | FHC | NDLAr | Singles | `NuEElastic`
 MiniProdN5.2-nueelastic-sandrift | Entirely neutrino-on-electron elastic scattering, 1 event / spill in the NDLAr volume. | `MiniProdN5p2_NDComplex_RHC.*.ndlarfid.sanddrift.nueelastic.singles` | 6.4e21-equiv | RHC | NDLAr | Singles | `NuEElastic`
 MiniProdN5.1-nueelastic-overlay-sandrift | Full nominal spill with a single neutrino-on-electron elastic scattering event in NDLAr added to each one. SAND drift design. | `MiniProdN5p1_NDComplex_FHC.*.full.sanddrift.nueelastic.overlay` | N/A (~85k spills) | FHC | Full ND complex | Overlay | "Nominal + `NuEElastic`"
-MiniProdN5.2-nueelastic-overlay-sandrift | Full nominal spill with a single neutrino-on-electron elastic scattering event in NDLAr added to each one. SAND drift design. | `MiniProdN5p1_NDComplex_FHC.*.full.sanddrift.nueelastic.overlay` | N/A (~85k spills) | RHC | Full ND complex | Overlay | "Nominal+`NuEElastic`"
+MiniProdN5.2-nueelastic-overlay-sandrift | Full nominal spill with a single neutrino-on-electron elastic scattering event in NDLAr added to each one. SAND drift design. | `MiniProdN5p1_NDComplex_RHC.*.full.sanddrift.nueelastic.overlay` | N/A (~85k spills) | RHC | Full ND complex | Overlay | "Nominal+`NuEElastic`"
 
 ### Output File Locations
 
