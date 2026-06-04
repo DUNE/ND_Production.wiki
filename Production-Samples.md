@@ -27,12 +27,20 @@ MiniProdN5.1-nueelastic-sandrift | Entirely neutrino-on-electron elastic scatter
 MiniProdN5.2-nueelastic-sandrift | Entirely neutrino-on-electron elastic scattering, 1 event / spill in the NDLAr volume. | `MiniProdN5p2_NDComplex_RHC.*.ndlarfid.sanddrift.nueelastic.singles` | 6.4e21-equiv | RHC | NDLAr | Singles | `NuEElastic`
 MiniProdN5.1-nueelastic-overlay-sandrift | Full nominal spill with a single neutrino-on-electron elastic scattering event in NDLAr added to each one. SAND drift design. | `MiniProdN5p1_NDComplex_FHC.*.full.sanddrift.nueelastic.overlay` | N/A (~85k spills) | FHC | Full ND complex | Overlay | "Nominal + `NuEElastic`"
 MiniProdN5.2-nueelastic-overlay-sandrift | Full nominal spill with a single neutrino-on-electron elastic scattering event in NDLAr added to each one. SAND drift design. | `MiniProdN5p1_NDComplex_RHC.*.full.sanddrift.nueelastic.overlay` | N/A (~85k spills) | RHC | Full ND complex | Overlay | "Nominal+`NuEElastic`"
+MiniProdN5.1-471 | Full spill with 471 m baseline instead of nominal. SAND drift design. | `MiniProdN5p1_NDComplex_FHC.*.full.sanddrift.471` | 7.5e17 | FHC | Full ND complex | Full | Nominal * 1.6
+MiniProdN5.1-471-Cosmic | Full spill with 471 m baseline instead of nominal. Cosmic overlay on NDLAr to simulate open shaft above. SAND drift design. | `MiniProdN5p1_NDComplex_FHC.*.full.cosmic.sanddrift.471` | 6e17 | FHC | Full ND complex | Full | Nominal * 1.6
 
 ### Output File Locations
 
 NERSC | FNAL 
 --- | --- 
 `/global/cfs/cdirs/dunepro/people/abooth/nd-production/output/MiniProdN5` | TBC
+
+***471 and 471+Cosmic***
+
+NERSC | FNAL 
+--- | --- 
+`/global/cfs/cdirs/dunepro/people/jclarkin/MiniProdN5` | TBC
 
 ### Versioning
 Repository / Package | Tag / Commit 
