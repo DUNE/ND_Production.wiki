@@ -4,6 +4,8 @@ For the live status of on-going productions, please see [this](https://malleable
 
 **To request an ND production sample** please use the [request form](https://docs.google.com/forms/d/e/1FAIpQLSc-gEOnPJWJWWNcFAkADCR1phdV_LEIRy7rYRvINv6lRXxelA/viewform?usp=header).
 
+**To interact with CAF files in a visual way through Jupyter notebook** there is a NDLAr event display available [here](https://github.com/DUNE/dune-nd-ana/tree/develop/ndlar-caf-display).
+
 Sample Name | Approximate POT (Order of Magnitude) | Horn Current | Neutrino Generation Volume(s) | Spill Structure | Flux | Notes
 --- | --- | --- | --- |--- |--- |---
 [MiniProdN5](https://github.com/DUNE/ND_Production/wiki/Production-Samples#miniprodn5) | See Sample Details | See Sample Details | See Sample Details | See Sample Details | See Sample Details | Complete up to and including `EDEPSIM_H5` and `TMSRECO`. Where there is a rock and anti-NDLAr fiducial component, the reuse rate is 4.
