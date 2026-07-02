@@ -164,7 +164,11 @@ python ProcessND.py
 ```
 Otherwise it won’t find `template.sh`.
 
+---
 
+# Running a particle gun
+
+See [instructions on slack](https://dunescience.slack.com/archives/C0183BT3W1W/p1783016264770189?thread_ts=1783011237.070889&cid=C0183BT3W1W) and [this tutorial](https://indico.fnal.gov/event/74681/contributions/342793/attachments/198796/276847/TMS_workshop_kjung.pdf).
 
 ---
 
