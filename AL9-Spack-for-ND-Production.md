@@ -1,0 +1,96 @@
+# Available Environments
+Coming soon.
+
+# Transition Status
+Coming soon.
+
+# Developing with Spack
+
+## Adding Packages
+Coming soon.
+
+## Creating an Environment from "Scratch"
+
+By from "scratch" I mean a new, empty environment, as opposed to one created from an existing lock file.
+
+### Example: Replacing the `sim2x2:ndlar012` Container for `run-edep-sim`
+
+This uses a Spack *subspack* and a *directory environment created from scratch* (not seeded from an existing `spack.lock`; the concretizer chooses the dependency tree).
+
+### 1. Create the subspack instance
+
+Source the cvmfs Spack only to get the `spack` command, then create the instance:
+
+```bash
+. /cvmfs/dune.opensciencegrid.org/spack/v1.2.2/share/spack/setup-env.sh
+cd /exp/dune/app/users/<user>/<workdir>
+spack subspack --with-padding $PWD/spack_build_instance_<date>
+```
+
+The instance has its own copy of Spack and its own config. It chains the cvmfs trees (`v1.1.1/opt/spack` and `packages/`) as upstreams: packages already on cvmfs are reused, and only new ones are built in the instance.
+
+## 2. Switch to the instance
+
+Start a fresh shell and source **only** the instance. The cvmfs setup is not needed again.
+
+```bash
+. /exp/dune/app/users/<user>/<workdir>/spack_build_instance_<date>/share/spack/setup-env.sh
+```
+
+### 3. Add the package recipes
+
+Copy the `edep_sim` and `dlpgenerator` recipes (`package.py` in each folder) into the instance's package repo. `spack location -p edep-sim` shows where.
+
+> TODO: add how the package repo was created/registered (see "Adding Packages" Section).
+
+Check that they load:
+
+```bash
+spack info edep-sim
+spack info dlpgenerator
+```
+
+### 4. Create the environment from scratch
+
+Use an absolute path:
+
+```bash
+ENV=/exp/dune/app/users/<user>/<workdir>/abooth-nd-run-edep-sim-ndlar012
+spack env create -d $ENV
+spack env activate -d $ENV
+```
+
+### 5. Add the spec, pinning the ROOT build
+
+```bash
+spack add edep-sim@4.0.0 +particlebomb target=x86_64_v3 %gcc@12.5.0 ^root/t4p2j3g
+```
+
+- Put `target=...` and `%gcc@...` immediately after the package name.
+- The `^root/t4p2j3g` pin is required. The default ROOT 6.28.12 on cvmfs (`2rxgsmi`) has an incomplete database record, and without the pin CMake fails with `Could NOT find Vdt`.
+
+### 6. Concretize and check
+
+```bash
+spack concretize
+spack spec -I | grep -E "root@|vdt|tbb|gsl|fftw"
+```
+
+ROOT should list fftw 3.3.10, gsl 2.8, intel-oneapi-tbb 2022.3.1, unuran and vdt 0.4.6.
+
+Status markers: `[^]` = reused from cvmfs, `[+]` = installed in the instance, ` - ` = will be built.
+
+### 7. Install
+
+```bash
+spack install -j 16 2>&1 | tee ~/edep-install.log
+```
+
+Geant4 10.7.4 and dlpgenerator build first, then edep-sim.
+
+### Troubleshooting notes
+
+- `spack find` inside an env lists only that env's specs. Use `spack -E find` to search everything.
+- Find by hash with a leading slash, e.g. `spack -E find -ld /t4p2j3g`.
+- A complete ROOT shows its compiler and dependencies in `spack -E find -ld`. A broken record (`2rxgsmi`) appears under "no compilers" and triggers `Missing dependency not in database` warnings.
+- Why the pin is needed: the concretizer reuses installed records. The incomplete ROOT record has no vdt/fftw/gsl/tbb edges, so they never reach `CMAKE_PREFIX_PATH`. Starting from the cvmfs `spack.lock` and removing its roots does not help, because the concretizer reuses installed records, not the lock.
