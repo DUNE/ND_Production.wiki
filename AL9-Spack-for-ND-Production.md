@@ -15,7 +15,7 @@ By from "scratch" I mean a new, empty environment, as opposed to one created fro
 
 ### Example: Replacing the `sim2x2:ndlar012` Container for `run-edep-sim`
 
-This uses a Spack *subspack* and a *directory environment created from scratch* (not seeded from an existing `spack.lock`; the concretizer chooses the dependency tree).
+This uses a Spack *subspack* and a *directory environment created from scratch* (not seeded from an existing `spack.lock`; the concretizer chooses the dependency tree). **Please note that this example is a mixture of my own informal notes from experimenting (Alex Booth) and Claude.** It includes roadblocks I hit for this specific example that might not always be relevant.
 
 ### 1. Create the subspack instance
 
@@ -41,7 +41,7 @@ Start a fresh shell and source **only** the instance. The cvmfs setup is not nee
 
 Copy the `edep_sim` and `dlpgenerator` recipes (`package.py` in each folder) into the instance's package repo. `spack location -p edep-sim` shows where.
 
-> TODO: add how the package repo was created/registered (see "Adding Packages" Section).
+> TODO: Add more details about how to do this, (see "Adding Packages" Section eventually).
 
 Check that they load:
 
@@ -94,3 +94,5 @@ Geant4 10.7.4 and dlpgenerator build first, then edep-sim.
 - Find by hash with a leading slash, e.g. `spack -E find -ld /t4p2j3g`.
 - A complete ROOT shows its compiler and dependencies in `spack -E find -ld`. A broken record (`2rxgsmi`) appears under "no compilers" and triggers `Missing dependency not in database` warnings.
 - Why the pin is needed: the concretizer reuses installed records. The incomplete ROOT record has no vdt/fftw/gsl/tbb edges, so they never reach `CMAKE_PREFIX_PATH`. Starting from the cvmfs `spack.lock` and removing its roots does not help, because the concretizer reuses installed records, not the lock.
+
+## Deployment
