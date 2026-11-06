@@ -46,7 +46,7 @@ spack subspack --with-padding $PWD/spack_build_instance_<date>
 Note that this assumes that you have already followed [these instructions](https://fnalssi.github.io/spack-at-fnal/pages/build_manager_process.html#installing-a-signing-key) to set up a signing key, which you do **once**.
 The instance has its own copy of Spack and its own config. It chains the cvmfs trees (`v1.1.1/opt/spack` and `packages/`) as upstreams: packages already on cvmfs are reused, and only new ones are built in the instance.
 
-# 2. Switch to the instance
+### 2. Switch to the instance
 
 Start a fresh shell and source **only** the instance. The cvmfs setup is not needed again.
 
