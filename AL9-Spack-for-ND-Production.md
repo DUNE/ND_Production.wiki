@@ -22,8 +22,12 @@ Coming soon.
 
 # Developing with Spack
 
-## Adding Packages
-Coming soon.
+## Adding a Package to the DUNE Spack Stack
+
+1. **Write a recipe.** Create a `package.py` for the package in the `dune_spack` repo (`spack_repo/dune_spack/packages/<name>/`), or in your own repo if you're just prototyping.
+2. **Test it in a subspack.** Make a subspack instance and a from-scratch environment, add the recipe's repo and `spack add` the package (see the procedure in Creating an Environment from "Scratch" section below for more details).
+3. **Open a PR to [`DUNE/dune_spack`](https://github.com/DUNE/dune_spack).** Describe what the recipe adds, how you tested it and any known issues.
+4. **To include it in the dunesw release environment,** also open a PR to [`DUNE/dune-release-configs`](https://github.com/DUNE/dune-release-configs) (the `included_yaml` files). Once it's merged there, the package is built as part of the release instead of by each user.
 
 ## Creating an Environment from "Scratch"
 
