@@ -17,6 +17,12 @@ spack env activate -d /exp/dune/app/users/abooth/Postdoc/nd-sim-reco/abooth-nd-r
 * Environment: `/exp/dune/app/users/abooth/Postdoc/nd-sim-reco/abooth-nd-run-edep-sim-ndlar012`
 * Important details: TODO
 
+### `run-ndlar-flow`:
+* Deployed?: N
+* Subspack: `/exp/dune/app/users/abooth/Postdoc/nd-sim-reco/spack_build_instance_261106`
+* Environment: `/exp/dune/app/users/abooth/Postdoc/nd-sim-reco/abooth-nd-run-ndlar-flow-lock`
+* Important details: TODO
+
 # Transition Status
 Coming soon.
 
