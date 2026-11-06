@@ -105,7 +105,7 @@ spack install -j 16 2>&1 | tee ~/edep-install.log
 
 Geant4 10.7.4 and dlpgenerator build first, then edep-sim.
 
-### 8. Make available for others on GPVMs as a directory-based environment:
+### 8. Make available for others on the GPVMs as a directory-based environment
 Give the environment and the subspack the correct permissions.
 ```bash
 chmod -R go+rX /exp/dune/app/users/abooth/Postdoc/nd-sim-reco/abooth-nd-run-edep-sim-ndlar012
