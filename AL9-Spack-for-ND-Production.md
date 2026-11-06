@@ -1,5 +1,21 @@
 # Available Environments
-Coming soon.
+For environments that have not "been deployed", you'll need to `source` the respective subspack env script and point at the environment directory with the full path. For example:
+```
+source /exp/dune/app/users/abooth/Postdoc/nd-sim-reco/spack_build_instance_261105/share/spack/setup-env.sh
+spack env activate -d /exp/dune/app/users/abooth/Postdoc/nd-sim-reco/abooth-nd-run-edep-sim-ndlar012
+```
+
+### `run-genie`:
+* Deployed?: Y
+* Subspack: N/A
+* Environment: `dunesw-10_23_00d01-justin-01_06_05-prototype`
+* Important details: TODO
+
+### `run-edep-sim`:
+* Deployed?: N 
+* Subspack: `/exp/dune/app/users/abooth/Postdoc/nd-sim-reco/spack_build_instance_261105`
+* Environment: `/exp/dune/app/users/abooth/Postdoc/nd-sim-reco/abooth-nd-run-edep-sim-ndlar012`
+* Important details: TODO
 
 # Transition Status
 Coming soon.
@@ -96,3 +112,4 @@ Geant4 10.7.4 and dlpgenerator build first, then edep-sim.
 - Why the pin is needed: the concretizer reuses installed records. The incomplete ROOT record has no vdt/fftw/gsl/tbb edges, so they never reach `CMAKE_PREFIX_PATH`. Starting from the cvmfs `spack.lock` and removing its roots does not help, because the concretizer reuses installed records, not the lock.
 
 ## Deployment
+Coming soon.
