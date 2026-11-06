@@ -60,9 +60,7 @@ Start a fresh shell and source **only** the instance. The cvmfs setup is not nee
 
 ### 3. Add the package recipes
 
-Copy the `edep_sim` and `dlpgenerator` recipes (`package.py` in each folder) into the instance's package repo. `spack location -p edep-sim` shows where.
-
-> TODO: Add more details about how to do this, (see "Adding Packages" Section eventually).
+Copy the `edep_sim` and `dlpgenerator` recipes (`package.py` in each folder) into the instance's package repo. `spack location -p edep-sim` shows where. See "Adding a Package to the DUNE Spack Stack" for more details.
 
 Check that they load:
 
